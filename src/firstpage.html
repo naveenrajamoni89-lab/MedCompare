@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              roboto: ["Roboto", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+  <section id="homepage">
+    <div class="bg-white/20 backdrop-blur-xl shadow-2xl rounded-3xl p-10 w-[400px] text-center border border-white/30">
+           <h1 class="text-4xl font-bold mb-4">Welcome to <span class="text-green-600">Med</span><span class="text-white">Compare</span></h1>
+           <p class="mb-8 text-white">Your gateway to seamless healthcare management.</p>
+      <div class="space-y-4">
+           <a href="./login.html" class="block w-full py-3 rounded-xl bg-white text-blue-600 font-semibold hover:bg-blue-600 hover:text-white transition duration-300 shadow-lg"> Login </a>
+           <a href="./signup.html" class="block w-full py-3 rounded-xl bg-black text-white font-semibold hover:bg-white hover:text-black transition duration-300 shadow-lg"> Sign Up </a>
+      </div>
+  </div>
+  </section>
+  <script src="./firstpage.js"></script>
+</body>
+</html>

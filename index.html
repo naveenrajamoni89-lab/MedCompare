@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MediCompare</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-blue-900 via-indigo-900 to-blue-800">
+
+<header class="bg-white/10 backdrop-blur-xl shadow-lg border-b border-white/20">
+    <div class="max-w-6xl mx-auto px-6 py-4 text-white">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <img src="/bgimages/medComparelogo.png" 
+                     class="w-[140px] h-[90px] object-contain" 
+                     alt="Logo">
+            </div>
+            <p class="hidden md:block text-white/80 text-sm tracking-wide">
+                Find the best medicine prices instantly
+            </p>
+        </div>
+    </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 py-16 text-center">
+
+    <h1 class="text-white text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+        Compare medicine prices in seconds
+    </h1>
+
+    <p class="text-white/80 text-lg mb-10">
+        Search across top pharmacies to find the lowest prices for
+        your prescriptions and OTC medicines in one place
+    </p>
+
+    <div class="max-w-2xl mx-auto">
+        <div class="relative my-6">
+            <input 
+                type="text" 
+                id="searchInput"
+                placeholder="Search for medicine (e.g., Paracetamol, Crocin, Vitamin D...)"
+                class="w-full px-6 py-4 pr-36 text-lg border border-white/30 bg-white/20 backdrop-blur-md text-white placeholder-white/70 rounded-full shadow-xl focus:outline-none focus:ring-4 focus:ring-blue-400 transition duration-300"
+                autocomplete="off"
+            >
+            <button 
+                id="searchBtn"
+                class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-2 rounded-full shadow-md transition duration-300"
+            >
+                Search
+            </button>
+        </div>
+
+        <section id="resultsSection" class="hidden mt-10 text-left">
+
+            <div class="bg-white/20 backdrop-blur-xl shadow-2xl shadow-sm rounded-2xl shadow-xl p-6 mb-8 border border-gray-100">
+                <h2 id="medicineName" class="text-2xl font-bold text-white mb-2"></h2>
+                <p id="medicineInfo" class="text-white"></p>
+                <p id="savingsAmount" class="text-green-600 mt-2"></p>
+            </div>
+
+            <div id="priceCards"
+                 class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            </div>
+
+        </section>
+
+        <div id="noResults" class="hidden text-red-400 text-lg font-semibold mt-6">
+            Medicine not found
+        </div>
+    </div>
+
+</main>
+
+<script type="module" src="js/main.js"></script>
+
+</body>  
+</html>

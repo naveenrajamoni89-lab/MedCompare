@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              roboto: ["Roboto", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <title>MedCompare - Login</title>
+</head>
+<body>
+    <div class="h-screen font-[Roboto] flex items-center justify-center" id="loginPage">
+    
+    <form id="loginForm"  class="w-[380px] bg-white/20 backdrop-blur-xl shadow-2xl shadow-sm rounded-[12px] p-6 space-y-4">
+             <h1 class="text-[22px] font-bold text-center text-[#21396c]">Login to MedCompare</h1>
+
+        <div class="bg-[hsl(216,24%,92%)] rounded-[10px] p-4 space-y-4">
+            <div>
+                <label for="loginNameInput" class="block mb-1 ml-1 font-bold">
+                   User Name 
+                </label>
+
+                <input type="text" id="loginNameInput" placeholder="user name" class="w-full p-3 rounded-md border focus:outline-none focus:ring-2 focus:ring-[#2d3a8c] transition duration-300" />
+
+                <p id="loginNameErrMsg" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            
+            <div>
+                <label for="loginPasswordInput" class="block mb-1 ml-1 font-bold">
+                 Enter Password
+                </label>
+
+                <input type="password" id="loginPasswordInput" placeholder="password" class="w-full p-3 rounded-md border focus:outline-none focus:ring-2  focus:ring-[#2d3a8c] transition duration-300" />
+                <p id="loginPasswordErrMsg" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            <div class="text-center">
+                <a id="loginBtn" class="block w-full py-3 rounded-xl  text-white font-semibold bg-blue-600 transition duration-300 shadow-lg"> Login </a>
+            </div>
+
+        </div>
+    </form>
+</div>
+<script src="./login.js"></script>
+</body>
+</html>

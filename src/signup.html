@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              roboto: ["Roboto", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <title>MedConnect - Login</title>
+</head>
+<body>
+    <div id="signupPage" class="h-screen font-[Roboto] flex items-center justify-center">
+    
+    <form id="signupForm"  class="w-[380px] bg-white/20 backdrop-blur-xl shadow-2xl shadow-sm rounded-[12px] p-6 space-y-4">
+             <h1 class="text-[22px] font-bold text-center text-[#21396c]"> SignUp to MedConnect </h1>
+
+        <div class="bg-transparent rounded-[10px] p-4 space-y-4">
+            <div>
+                <label for="signupNameInput" class="block mb-1 ml-1 font-bold">
+                   Create user name 
+                </label>
+
+                <input type="text" id="signupNameInput" placeholder="User Name" class="w-full p-3 rounded-md border focus:outline-none focus:ring-2 focus:ring-[#2d3a8c] transition duration-300" />
+
+                <p id="signupNameErrMsg" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            
+            <div>
+                <label for="SignupPasswordInput" class="block mb-1 ml-1 font-bold">
+                 New password
+                </label>
+
+                <input type="password" id="SignupPasswordInput" placeholder="password" class="w-full p-3 rounded-md border focus:outline-none focus:ring-2  focus:ring-[#2d3a8c] transition duration-300" />
+                <p id="SignupPasswordErrMsg" class="text-red-500 text-sm mt-1"></p>
+            </div>
+            <div>
+                <label for="ConfirmPasswordInput" class="block mb-1 ml-1 font-bold">
+                 Confirm password
+                </label>
+
+                <input type="password" id="ConfirmPasswordInput" placeholder="confirm password" class="w-full p-3 rounded-md border focus:outline-none focus:ring-2  focus:ring-[#2d3a8c] transition duration-300" />
+                <p id="ConfirmPasswordErrMsg" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            <!-- Button -->
+            <div class="text-center my-4">
+                 <a id="signupBtn" class="block w-full py-3 rounded-xl  text-white font-semibold bg-blue-600 text-[17px] transition duration-300 shadow-lg"> signup</a>
+            </div>
+          <a href="./login.html" class="p-4">Already a member?</a>
+          </form>
+    </div>
+</div>
+<script src="./signup.js"></script>
+</body>
+</html>
